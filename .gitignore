@@ -1,0 +1,12 @@
+# Unity build debug artifacts
+NuevasCarreras/CarreraEscobas_BurstDebugInformation_DoNotShip/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Unity runtime logs, if generated beside the executable
+Player.log
+Crashes/
